@@ -1,0 +1,22 @@
+7 files are the sionna.rt (ray tracing) tutorials/examples. They cover loading 3D environments, modeling how radio waves interact with surfaces, computing coverage maps and mobility, and radar/target signatures.
+
+Here is the best order to work through them:
+1. Scene Setup & Geometry
+
+    Introduction.ipynb — Start here to load a 3D scene, place transmitters/receivers, and trace basic propagation paths.
+
+    Scene-Edit.ipynb — Learn how to modify objects, materials, or scene elements programmatically (e.g., moving objects or changing surface properties).
+
+2. Wave Propagation Physics
+
+    Scattering.ipynb — Models diffuse scattering off rough surfaces (beyond simple specular reflection).
+
+    Diffraction.ipynb — Models waves bending around edges/corners into shadowed regions.
+
+3. Spatial Coverage, Dynamics & Radar Applications
+
+    Radio-Maps.ipynb — Computes 2D/3D path-gain or coverage maps across a scene.
+
+    Mobility.ipynb — Simulates moving transmitters, receivers, or dynamic environments over time.
+
+    RCS.ipynb — Computes Radar Cross Section (RCS) to analyze how targets reflect radar signals.
